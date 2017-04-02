@@ -1,0 +1,13 @@
+# Version 1.0 Roadmap
+
+Version 1.0 of TinyLog will be considered feature complete when the following features are available:
+ - Landing page
+ - Create user account
+ - Login/logout
+ - Create new Log
+ - Invite users to Log
+ - Create Log Entry
+ - Delete Log Entry
+ - Add Log Entry Label
+ - Delete Log Entry Label
+ - Filter Log by Label
