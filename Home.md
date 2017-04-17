@@ -1,6 +1,5 @@
-# Version 1.0 Roadmap
-
-Version 1.0 of TinyLog will be considered feature complete when the following features are available:
+# Beta Release Roadmap
+The first Beta Release of TinyLog will be considered feature complete when the following features are available:
  - Landing page
  - Create user account
  - Login/logout
