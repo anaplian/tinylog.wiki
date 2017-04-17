@@ -12,8 +12,8 @@ String. The user's password used to authenticate them.
 ### name
 String (<30 chars). The display name for the log.
 ### log_entries
-List<TinyLogEntry>. The log entries that belong to this log.
+List[TinyLogEntry]. The log entries that belong to this log.
 ### description
 String (<300 chars, optional). A short description of the log.
 ### members
-List<TinyLogUser>(minimum length = 1). The users that have access to the log.
+List[TinyLogUser](minimum length = 1). The users that have access to the log.
