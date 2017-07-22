@@ -1,9 +1,11 @@
 # Beta Release Roadmap
 The first Beta Release of TinyLog will be considered feature complete when the following features are available:
  - Landing page
+   - https://github.com/anaplian/tinylog/issues/11
  - Create user account
  - Login/logout
- - [Create new log](https://github.com/anaplian/tinylog/issues/8)
+ - Create new log
+   - https://github.com/anaplian/tinylog/issues/8
  - Delete Log
  - Invite users to Log
  - Make user admin
