@@ -4,7 +4,9 @@ The first Beta Release of TinyLog will be considered feature complete when the f
  - Create user account
  - Login/logout
  - Create new Log
+ - Delete Log
  - Invite users to Log
+ - Make user admin
  - Create Log Entry
  - Delete Log Entry
  - Add Log Entry Label
