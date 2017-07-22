@@ -1,6 +1,6 @@
 # TinyLog Data Model
 
-## Users
+## User
 ### username
 String (<30 chars). The user's username used to identify them throughout the app. This must be unique and cannot be changed.
 ### display_name
@@ -8,12 +8,41 @@ String (<30 chars, optional). If present, this is what will be displayed when a 
 ### password
 String. The user's password used to authenticate them.
 
-## TinyLog
+## Log
 ### name
 String (<30 chars). The display name for the log.
-### log_entries
-List[TinyLogEntry]. The log entries that belong to this log.
+### entries
+List[Entry]. The log entries that belong to this log.
 ### description
 String (<300 chars, optional). A short description of the log.
-### members
-List[TinyLogUser](minimum length = 1). The users that have access to the log.
+
+## Entry
+### title
+String (<30 chars). The display name for the log entry.
+### description
+String (<300 chars, optional). A short description of the log entry.
+### labels
+List[Label]. The labels that have been applied to this log entry.
+### author
+User. The user that created the log entry.
+
+## Label
+### log
+Log. The log to which the label belongs.
+### title
+String (<30 chars). The display name for the label.
+### color
+String (6 chars). The hex code for the color of the label.
+
+## LogPermission
+### log
+Log. The log to which this permission applies.
+### user
+User. The user to which this permission applies.
+### read
+Boolean (default false). Whether or not the user has read access to the log.
+### write
+Boolean (default false). Whether or not the user can add entries to the log.
+### admin
+Boolean (default false). Whether or not the user has admin access to the log. 
+Admins can delete the log, edit log metadata and invite other users to the log.
