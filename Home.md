@@ -3,7 +3,7 @@ The first Beta Release of TinyLog will be considered feature complete when the f
  - Landing page
  - Create user account
  - Login/logout
- - Create new Log
+ - [Create new log](https://github.com/anaplian/tinylog/issues/8)
  - Delete Log
  - Invite users to Log
  - Make user admin
