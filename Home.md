@@ -5,6 +5,7 @@ The first Beta Release of TinyLog will be considered feature complete when the f
  - Create user account
    - https://github.com/anaplian/tinylog/issues/1
  - Login/logout
+   - https://github.com/anaplian/tinylog/issues/3
  - Create new log
    - https://github.com/anaplian/tinylog/issues/8
  - Delete Log
