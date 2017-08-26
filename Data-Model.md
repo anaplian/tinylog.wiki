@@ -9,12 +9,16 @@ String (<30 chars, optional). If present, this is what will be displayed when a 
 String. The user's password used to authenticate them.
 
 ## Log
+### owner
+User. The user that has admin rights over the log.
 ### name
 String (<30 chars). The display name for the log.
-### entries
-List[Entry]. The log entries that belong to this log.
 ### description
 String (<300 chars, optional). A short description of the log.
+### entries
+List[Entry]. The log entries that belong to this log.
+### created_at
+DateTime. The date/time at which the log was created.
 
 ## Entry
 ### title
@@ -25,6 +29,8 @@ String (<300 chars, optional). A short description of the log entry.
 List[Label]. The labels that have been applied to this log entry.
 ### author
 User. The user that created the log entry.
+### created_at
+DateTime. The date/time at which the entry was created.
 
 ## Label
 ### log
