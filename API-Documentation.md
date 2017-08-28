@@ -35,6 +35,7 @@ POST /users/
 
 Response:
 {
+ "_link": "http://example.com/users/myuser/",
   "username": "myuser",
   "display_name": "Mr. User"
 }
